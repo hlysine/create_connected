@@ -5,7 +5,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
     id 'org.parchmentmc.librarian.forgegradle' version '1.+'
     id 'org.spongepowered.mixin' version '0.7.38'
-    id 'me.modmuss50.mod-publish-plugin' version '2.0.0-beta.1'
+    id 'me.modmuss50.mod-publish-plugin' version '2.2.1'
 }
 
 def secrets = new Properties()
@@ -334,6 +334,8 @@ publishMods {
     curseforge {
         accessToken = secrets.CURSEFORGE_TOKEN
         projectId = "947914"
+        client = true
+        server = true
         minecraftVersions.add(minecraft_version)
     }
 }
